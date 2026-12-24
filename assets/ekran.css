@@ -5,6 +5,10 @@
 .ovh .hdr .logo small{color:inherit;opacity:.9}
 .ovh .hdr.open,.ovh .hdr.open .nav{background:rgba(14,24,34,.94);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .ovh .hdr .hbtn{text-shadow:none}
+/* 24.12 (KATE): название в шапке читается на любом фоне — целиком цветом шапки, без цвета темы; на светлых фонах (.lt: пляж, зонтики) шапка тёмная */
+.ovh .hdr .logo b i{color:inherit}
+.ovh:has(.bgh.lt) .hdr:not(.open){color:#14283a;text-shadow:0 1px 2px rgba(255,255,255,.55)}
+.ovh:has(.bgh.lt) .bgh.lt .ov{background:none}
 /* плашка */
 .gl{position:relative;width:min(520px,100%);padding:clamp(18px,2.2vw,28px);border-radius:26px;color:#fff;text-align:left;
   background-color:rgba(14,34,50,.24);background-image:linear-gradient(135deg,rgba(255,255,255,.3),rgba(255,255,255,0) 38%,rgba(255,255,255,.07) 70%,rgba(255,255,255,.18));
@@ -29,7 +33,7 @@
 .bgh .bgx>div{position:absolute;pointer-events:none}.bgh .cover{inset:0}.bgh .right{top:0;bottom:0;right:0;width:min(62%,900px)}
 .bgh .ov{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,rgba(6,20,32,.32),rgba(6,20,32,0) 26%)}
 .bgh .fin{position:relative;z-index:2;width:100%;padding:130px 0 64px}
-.bgh.lt .gl{background-color:rgba(20,40,60,.30)}
+.bgh.lt .gl{background-color:rgba(20,40,60,.55)}
 /* зонтики (фон 30) с морем (фон 22) и песком */
 .sea30{background:linear-gradient(180deg,#fff6e6,#fdeccf 55%)}
 .sea30 .waves{left:0;right:0;bottom:11%;height:44%}
